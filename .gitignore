@@ -1,7 +1,0 @@
-/*
-
-!.gitignore
-
-# .config erlauben
-!/.config/
-!/.config/**
