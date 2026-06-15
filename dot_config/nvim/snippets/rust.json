@@ -1,0 +1,14 @@
+{
+  "error": {
+    "prefix": "rs-error",
+    "body": [
+        "use thiserror::Error;",
+        "",
+        "#[derive(Debug, Error)]",
+        "pub enum ${1:name} {",
+        "    //",
+        "}"
+    ],
+    "description": "#[derive(Debug, Error)]"
+  }
+}

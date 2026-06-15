@@ -1,0 +1,18 @@
+return {
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      inlay_hints = { enabled = false },
+      servers = {
+        -- ensure_installed = {
+        --   "yamlfmt",
+        -- },
+        intelephense = {
+          cmd = { "intelephense", "--stdio" },
+          filetypes = { "php" },
+          root_markers = { "composer.json", ".git" },
+        },
+      },
+    },
+  },
+}
